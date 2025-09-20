@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Jangli Billi</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-image: url(C:\Users\NISHA\Pictures\IMG20220707000514.jpg); /* Tumhari photo */
+    background-size: cover;
+    background-position: center;
+    filter: blur; /* Halka blur */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.4); /* Text ke liye subtle overlay */
+    z-index: 0;
+  }
+  .content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    color: white;
+  }
+  .cake {
+    width: 200px;
+    cursor: pointer;
+    animation: bounce 1s infinite;
+  }
+  .message {
+    display: none;
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 20px;
+    animation: fadeIn 2s forwards;
+    max-width: 600px;
+    line-height: 1.5;
+  }
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+  @keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+</style>
+</head>
+<body>
+<div class="overlay"></div>
+<div class="content">
+  <img src="https://i.imgur.com/0o9jQ7k.png" alt="Cake" class="cake" onclick="startCelebration()">
+  <div class="message" id="message">
+    <p>Happy Birthday Jangli Billi! 😻</p>
+    <p>Aaj ka din sirf tumhare liye hai, aur main har pal ye wish karta hoon ki tum hamesha khush raho. Tum meri life ki sunshine ho, meri har muskaan ka reason ho, aur tumhare bina meri duniya adhoori hai. Tumhari hasi, tumhari pyari baatein, aur tumhari sweetness ne meri life ko ek magical journey bana diya hai. Aaj ke din, main sirf itna chahta hoon ki tumhe duniya ka sabse beautiful aur special feeling mile. Love you forever, meri jaan 💖🎂</p>
+  </div>
+</div>
+<audio id="birthdaySong" src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" preload="auto"></audio>
+<audio id="romanticSong" src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" preload="auto"></audio>
+<script>
+function startCelebration() {
+  document.getElementById('birthdaySong').play();
+  setTimeout(() => {
+    document.getElementById('birthdaySong').pause();
+    document.getElementById('romanticSong').play();
+    document.getElementById('message').style.display = 'block';
+  }, 5000); // Birthday song duration ke liye adjust kar sakte ho
+}
+</script>
+</body>
+</html>
